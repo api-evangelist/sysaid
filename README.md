@@ -88,19 +88,25 @@ Everything profiled for SysAid is published on APIs.io rather than in this repos
 - [SysAid Utilities API](https://apis.io/apis/sysaid/sysaid-utilities-api/) — The Utilities API from SysAid — 3 operation(s) for utilities.
 - [SysAid Webhooks API](https://apis.io/apis/sysaid/sysaid-webhooks-api/) — The Webhooks API from SysAid — 5 operation(s) for webhooks.
 - [SysAid C Is API](https://apis.io/apis/sysaid/sysaid-cis-api/) — The CIs API from SysAid — 9 operation(s) for cis.
-- [SysAid Action Items API](https://apis.io/apis/sysaid/sysaid-action-items-api/) — The Action Items API from SysAid — 4 operation(s) for action items.
-- [SysAid End Users API](https://apis.io/apis/sysaid/sysaid-end-users-api/) — The End Users API from SysAid — 8 operation(s) for end users.
-- [SysAid Related Items API](https://apis.io/apis/sysaid/sysaid-related-items-api/) — The Related Items API from SysAid — 3 operation(s) for related items.
+- [SysAid Action Items API](https://apis.io/apis/sysaid/sysaid-action-items-api/) — The Action Items API from SysAid, for action items.
+- [SysAid End Users API](https://apis.io/apis/sysaid/sysaid-end-users-api/) — The End Users API from SysAid, for end users.
+- [SysAid Related Items API](https://apis.io/apis/sysaid/sysaid-related-items-api/) — The Related Items API from SysAid, for related items.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Sysaid Webhooks](https://apis.io/asyncapis/sysaid/sysaid-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Sysaid Agentic Access](https://apis.io/agentic-access/sysaid/sysaid-agentic-access/)
+- [SysAid Agentic Access](https://apis.io/agentic-access/sysaid/sysaid-agentic-access/)
 
 #### Collections (17)
 
@@ -124,13 +130,26 @@ Postman and Open Collection request collections.
 - [SysAid REST ActionItems Utilities API](https://apis.io/collections/sysaid/open-sysaid-utilities-api/)
 - [SysAid REST ActionItems Webhooks API](https://apis.io/collections/sysaid/open-sysaid-webhooks-api/)
 
-#### Security (3)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SysAid API Rules](https://apis.io/rules/sysaid/sysaid-rules/)
+
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Sysaid Authentication](https://apis.io/security/sysaid/sysaid-authentication/)
-- [Sysaid Domain Security](https://apis.io/security/sysaid/sysaid-domain-security/)
-- [Sysaid Vulnerability Disclosure](https://apis.io/security/sysaid/sysaid-vulnerability-disclosure/)
+- [SysAid Authentication](https://apis.io/security/sysaid/sysaid-authentication/)
+- [SysAid Domain Security](https://apis.io/security/sysaid/sysaid-domain-security/)
+- [SysAid Trust Center](https://apis.io/security/sysaid/sysaid-trust-center/)
+- [SysAid Vulnerability Disclosure](https://apis.io/security/sysaid/sysaid-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SysAid Plans Pricing](https://apis.io/plans/sysaid/sysaid-plans-pricing/)
 
 ## Where to find this API
 
@@ -138,24 +157,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.sysaid.com)
 - [Documentation](https://documentation.sysaid.com/)
+- [Getting started](https://developers.sysaid.com/docs/sysaid-api-overview)
+- [API reference](https://developers.sysaid.com/reference)
 - [Pricing](https://www.sysaid.com/pricing)
+- [Changelog](https://developers.sysaid.com/changelog)
 - [Blog](https://www.sysaid.com/feed)
+- [Security](https://www.sysaid.com/autonomous-it-engineer/security)
+- [Privacy policy](https://www.sysaid.com/privacy)
 - [GitHub](https://github.com/sysaid)
 
 ## API Evangelist rating
 
-**Kin Score 27.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 42.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 2.6 |
-| Developer ergonomics | 26.2 |
-| Access clarity | 23.7 |
+| Contract quality | 48.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 19.1 |
 
-**Agent readiness 17.3** — agent-aware
+**Agent readiness 18.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -178,6 +202,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
